@@ -22,3 +22,5 @@
    1. Eliminación
    1. Carrera 1vs1
    1. Carrera por equipos
+1. [**Personajes**](https://github.com/Pedrobusou/v-zero/wiki/Personajes)
+1. [**Resources**](https://github.com/Pedrobusou/v-zero/wiki/Resources)
