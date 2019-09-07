@@ -1,3 +1,3 @@
 Welcome to the V-Zero wiki!
 
-**V-Zero** es un juego de **carreras futurista de alta velocidad**, tomando como inspiración otras franquicias como **F-Zero, Wipeout y Redout**.
+**V-Zero** is a **future lightspeed fast racing game**, inspired by other franchises like **F-Zero, Wipeout and Redout**.
