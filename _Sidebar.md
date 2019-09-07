@@ -6,6 +6,7 @@
       1. Buildings
       1. Roads
       1. Underground (sewers, subway)
+   1. Announcer
    1. Resources
       1. Weapons
       1. Materials
